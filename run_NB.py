@@ -1,10 +1,8 @@
 """
-CS260 Lab 4: TODO description
+CS260 Lab 5: TODO description
 Author:
 Date:
 """
-
-import argparse
 
 ################################################################################
 # CLASSES
@@ -16,7 +14,7 @@ class Example:
         """Helper class (like a struct) that stores info about each example."""
         # dictionary. key=feature name: value=feature value for this example
         self.features = features
-        self.label = label # in {0, 1}
+        self.label = label # in {0, 1, 2, ..., K-1}
 
 class Partition:
 
@@ -48,19 +46,20 @@ def main():
 ################################################################################
 
 def parse_args():
-    """Parse command line arguments (train and test csv files)."""
-    parser = argparse.ArgumentParser(description='run Naive Bayes method')
-
-    parser.add_argument('train_filename', help='path to train csv file')
-    parser.add_argument('test_filename', help='path to test csv file')
-
-    args = parser.parse_args()
-
-    return args
+    """Parse command line arguments (train and test files)."""
+    pass
+    # TODO return arguments
 
 def read_csv(filename):
     """
     TODO: read the CSV file (from the str filename) into the Partition format.
+    """
+    pass
+    # TODO return a Partition instance
+
+def read_arff(filename):
+    """
+    TODO: read the arff file (from the str filename) into the Partition format.
     """
     pass
     # TODO return a Partition instance
