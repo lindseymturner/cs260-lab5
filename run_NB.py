@@ -46,7 +46,9 @@ def main():
 ################################################################################
 
 def parse_args():
-    """Parse command line arguments (train and test files)."""
+    """
+    TODO: Parse command line arguments (train and test files).
+    """
     pass
     # TODO return arguments
 
