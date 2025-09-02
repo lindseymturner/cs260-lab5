@@ -2,9 +2,7 @@
 
 Name 1:
 
-Name 2:
-
-Work Distribution:
+Name 2 (optional):
 
 Number of Late Days Using for this lab:
 
@@ -28,12 +26,12 @@ Number of Late Days Using for this lab:
 
 3. Re-run your method with the `corrected` train/test data. What accuracy do you obtain now? Explain the difference between the two datasets and why this accuracy change makes sense.
 
-4. What (if anything) is concerning about being able to predict such a protected attribute
+4. Compute the balanced error rate (BER) for your method on the corrected census data. What does this value imply?
+
+5. What (if anything) is concerning about being able to predict such a protected attribute
 from the other attributes (especially using an algorithm like Naive Bayes that does not explicitly account for feature interactions)?  If the actual "label" were "hired" or "not hired" for a job, and you
 were responsible for making this decision, how would you deal with data where features were
 redundantly encoded?
-
-5. How would you identify which features (and potentially specific feature values) are most predictive of sex? Write up your strategy and results.
 
 ---
 
